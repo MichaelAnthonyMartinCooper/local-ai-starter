@@ -1,0 +1,3 @@
+Local-first AI means my data lives on my machine.
+I want full control over memory, embeddings, and models.
+No cloud dependency for core intelligence.

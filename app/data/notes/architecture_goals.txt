@@ -1,0 +1,5 @@
+My AI system should have:
+- Long-term memory (vector database)
+- Fast semantic search
+- Modular services (ingestion, retrieval, chat)
+- Fully reproducible local infrastructure using Docker

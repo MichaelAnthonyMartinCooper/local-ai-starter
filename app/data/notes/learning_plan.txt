@@ -1,0 +1,6 @@
+Learning roadmap:
+1. Local embeddings with fastembed
+2. Vector search with Qdrant
+3. RAG pipelines
+4. Local LLM inference (Ollama or llama.cpp)
+5. Eventually, custom models and fine-tuning
